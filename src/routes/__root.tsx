@@ -24,7 +24,7 @@ export const Route = createRootRoute({
         name: 'viewport',
       },
       {
-        title: 'Palwiz',
+        title: 'Palwiz2',
       },
     ],
   }),
